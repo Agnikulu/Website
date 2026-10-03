@@ -74,7 +74,7 @@ export default function IndexPage() {
           </AnimatedText>
           <div className="mt-4 max-w-[42rem] text-center">
             <p className="leading-normal text-muted-foreground text-sm sm:text-base">
-              Student at the University of Maryland studying Computer Science minoring in Technology Entrepreneurship &amp; Corporate Innovation. Passionate about building software and technology solutions, exploring AI&apos;s potential in healthcare, and driving innovation in early-stage startups.
+Computer Science student at the University of Maryland minoring in Technology Entrepreneurship, currently a Software Engineer Intern at Tesla. I build AI agents, ML systems, and distributed infrastructure, with past work at AWS, Amazon Leo, and Booz Allen Hamilton and published research on AI in healthcare.
             </p>
           </div>
           <div className="flex flex-col mt-10 items-center justify-center sm:flex-row sm:space-x-4 gap-3">

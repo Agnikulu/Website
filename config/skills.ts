@@ -64,6 +64,22 @@ export const skillsUnsorted: skillsInterface[] = [
     icon: Icons.nodejs, // fallback icon
     category: "Languages",
   },
+  {
+    name: "Kotlin",
+    description:
+      "Modern JVM language for Android development.",
+    rating: 4,
+    icon: Icons.java,
+    category: "Languages",
+  },
+  {
+    name: "Bash",
+    description:
+      "Shell scripting for automation and Linux tooling.",
+    rating: 4,
+    icon: Icons.nodejs,
+    category: "Languages",
+  },
   // Frameworks
   {
     name: "React",
@@ -119,6 +135,22 @@ export const skillsUnsorted: skillsInterface[] = [
     description: "End-to-end open source platform for machine learning.",
     rating: 4,
     icon: Icons.nodejs, // fallback icon
+    category: "Frameworks",
+  },
+  {
+    name: "Express.js",
+    description:
+      "Minimal Node.js framework for REST APIs.",
+    rating: 4,
+    icon: Icons.express,
+    category: "Frameworks",
+  },
+  {
+    name: "Selenium",
+    description:
+      "Browser automation for scraping and testing.",
+    rating: 4,
+    icon: Icons.python,
     category: "Frameworks",
   },
   // Tools & Infrastructure
@@ -185,6 +217,14 @@ export const skillsUnsorted: skillsInterface[] = [
     icon: Icons.gitBranch,
     category: "Tools & Infrastructure",
   },
+  {
+    name: "DynamoDB",
+    description:
+      "Serverless NoSQL key-value database on AWS.",
+    rating: 4,
+    icon: Icons.amazonaws,
+    category: "Tools & Infrastructure",
+  },
   // AI/ML
   {
     name: "LangChain",
@@ -197,6 +237,54 @@ export const skillsUnsorted: skillsInterface[] = [
     name: "scikit-learn",
     description: "Machine learning library for Python.",
     rating: 4,
+    icon: Icons.python,
+    category: "AI/ML",
+  },
+  {
+    name: "LLMs & AI Agents",
+    description:
+      "Building agentic systems with LangGraph, MCP, and the Claude API.",
+    rating: 5,
+    icon: Icons.nodejs,
+    category: "AI/ML",
+  },
+  {
+    name: "RAG",
+    description:
+      "Retrieval-augmented generation with vector search and grounded citations.",
+    rating: 5,
+    icon: Icons.nodejs,
+    category: "AI/ML",
+  },
+  {
+    name: "Amazon Bedrock",
+    description:
+      "Managed AWS service for building with foundation models.",
+    rating: 4,
+    icon: Icons.amazonaws,
+    category: "AI/ML",
+  },
+  {
+    name: "MLflow",
+    description:
+      "Experiment tracking and model lifecycle management.",
+    rating: 4,
+    icon: Icons.python,
+    category: "AI/ML",
+  },
+  {
+    name: "Qdrant",
+    description:
+      "Vector database for semantic search.",
+    rating: 4,
+    icon: Icons.nodejs,
+    category: "AI/ML",
+  },
+  {
+    name: "Pandas",
+    description:
+      "Data analysis and manipulation in Python.",
+    rating: 5,
     icon: Icons.python,
     category: "AI/ML",
   },

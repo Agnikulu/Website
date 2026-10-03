@@ -18,7 +18,7 @@ export const projects: ProjectInterface[] = [
     name: "WikiSurge",
     category: ["Full Stack", "Systems", "Data Engineering"],
     shortDescription:
-      "Real-time analytics dashboard tracking 600K+ daily Wikipedia edits with Go, Kafka, and Elasticsearch.",
+      "Live Wikipedia trend tracker streaming 400K+ daily edits through Go and Kafka to detect breaking news as it happens.",
     websiteLink: "https://wikisurge.net",
     techStack: [
       "Go",
@@ -31,8 +31,9 @@ export const projects: ProjectInterface[] = [
       "Prometheus",
     ],
     descriptionBullets: [
-      "Built real-time analytics dashboard serving 1.5K+ monthly users tracking 600K+ daily Wikipedia edits using Go and Kafka with 3 parallel consumer groups, achieving 200ms p95 latency and indexing 2M+ events in Elasticsearch",
-      "Engineered breaking news detector using Redis spike detection identifying events within 500ms by analyzing 10x edit rate anomalies across 50K+ pages, delivered via WebSocket dashboard with live edit feed and trending topics",
+      "Built a live Wikipedia trend tracker in Go for 2K+ users, streaming 400K+ daily edits via Kafka into per-page counters",
+      "Served search on 50K+ pages at 200ms p95 (3× faster) by indexing by day so queries skip old data, and caching in Redis",
+      "Detected breaking news by flagging sliding-window edit-rate spikes per page, then summarizing each surge with an LLM",
     ],
   },
   {
@@ -42,10 +43,11 @@ export const projects: ProjectInterface[] = [
     shortDescription:
       "A Stanford University research game for families with children ages 3-12. Uses AI to analyze children's behavioral expressions from home video to aid autism research.",
     websiteLink: "https://formative.jmir.org/2023/1/e39917",
-    techStack: ["TensorFlow", "Java", "Android"],
+    techStack: ["Python", "Java", "Kotlin", "TensorFlow Lite", "Android"],
     descriptionBullets: [
-      "Shipped facial expression classifier to 10K+ users on Android and collaborated with Stanford's Wall Lab researchers to integrate on-device ML inference for real-time autism spectrum disorder screening during clinical therapy sessions",
-      "Achieved 14x model compression with only 1.12% accuracy trade-off by applying TensorFlow Lite quantization and pruning, enabling sub-100ms classification on consumer devices; published research in JMIR Formative Research",
+      "Shipped an on-device facial expression classifier to 10K+ Android users, so therapy-session video never leaves the phone",
+      "Shrank the model 14× at a 1.12% accuracy cost by quantizing weights to 8-bit integers and pruning near-zero ones in TFLite",
+      "Built a Flower federated learning pipeline that keeps raw data on-device and shares only model weights, raising accuracy by 8%",
     ],
   },
 ];

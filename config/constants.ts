@@ -62,7 +62,19 @@ export type ValidSkills =
   | "LangChain"
   | "scikit-learn"
   | "TensorFlow Lite"
-  | "Android";
+  | "Android"
+  | "Kotlin"
+  | "Bash"
+  | "Express.js"
+  | "Selenium"
+  | "DynamoDB"
+  | "Amazon Bedrock"
+  | "MLflow"
+  | "Qdrant"
+  | "Pandas"
+  | "WebSockets"
+  | "Grafana"
+  | "Prometheus";
 
 export type ValidCategory =
   | "Full Stack"
