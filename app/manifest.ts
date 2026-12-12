@@ -1,40 +1,17 @@
 import type { MetadataRoute } from "next";
 
+import { site } from "@/config/content";
+
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Agnik Banerjee Portfolio",
-    short_name: "Agnik's Portfolio",
-    description:
-      "Agnik Banerjee's modern developer portfolio built with Next.js - available as an open-source template",
+    name: `${site.name} · Portfolio`,
+    short_name: site.name,
+    description: site.description,
     start_url: "/",
     display: "standalone",
-    background_color: "#ffffff",
-    theme_color: "#000000",
-    icons: [
-      {
-        src: "/favicon.ico",
-        sizes: "64x64",
-        type: "image/png",
-      },
-      {
-        src: "/favicon.ico",
-        sizes: "64x64",
-        type: "image/png",
-        purpose: "maskable",
-      },
-    ],
-    categories: [
-      "portfolio",
-      "template",
-      "development",
-      "nextjs",
-      "react",
-      "developer",
-      "web development",
-      "open source",
-    ],
+    background_color: "#FBF6EE",
+    theme_color: "#B3141C",
+    icons: [{ src: "/favicon.ico", sizes: "64x64", type: "image/x-icon" }],
     lang: "en",
-    dir: "ltr",
-    scope: "/",
   };
 }
