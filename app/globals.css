@@ -82,13 +82,17 @@ section { padding: 100px 0; position: relative; }
 .clip { width: 46px; height: 30px; margin: -4px auto 0; background: linear-gradient(#cfc7bd, #9e958b); border-radius: 6px 6px 10px 10px; position: relative; z-index: 2; }
 .badge { background: #fff; border-radius: 18px; padding: 14px 16px 16px; margin-top: -8px; box-shadow: 0 28px 50px -24px rgba(70, 20, 20, 0.5), 0 0 0 1px var(--line); position: relative; }
 .badge .hole { width: 56px; height: 10px; border-radius: 99px; background: var(--cream); margin: 0 auto 10px; box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.2); }
-.bphoto { position: relative; aspect-ratio: 1; border-radius: 12px; overflow: hidden; pointer-events: none; background: var(--line); }
+.bt { font: 500 10px var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--red); text-align: center; }
+.bphoto { position: relative; aspect-ratio: 1; border-radius: 12px; margin-top: 10px; overflow: hidden; pointer-events: none; background: var(--line); }
 .bphoto img { object-fit: cover; object-position: center 30%; }
 .bname { font-family: var(--serif); font-size: 26px; line-height: 1.05; margin-top: 12px; text-transform: uppercase; color: var(--ink); }
 .bname em { color: var(--red); text-transform: none; }
 .brole { font: 600 12px var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: #fff; background: var(--red); display: inline-block; padding: 5px 9px; margin-top: 10px; }
-.bfoot { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; font: 500 11px var(--mono); color: var(--ink2); text-transform: uppercase; }
-.bar { width: 84px; height: 24px; background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 4px, var(--ink) 4px 5px, transparent 5px 8px, var(--ink) 8px 11px, transparent 11px 13px); }
+.bfoot { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 14px; font: 500 10px var(--mono); letter-spacing: 0.06em; line-height: 1.25; color: var(--ink2); text-transform: uppercase; }
+.bseal { display: flex; align-items: center; gap: 7px; }
+.bseal img { width: 26px; height: 26px; flex: none; }
+.strap span { position: absolute; left: 50%; top: 8px; transform: translateX(-50%); writing-mode: vertical-rl; font: 500 10px var(--mono); letter-spacing: 0.2em; text-transform: uppercase; color: #fff; white-space: nowrap; }
+.bar { width: 70px; flex: none; height: 24px; background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 4px, var(--ink) 4px 5px, transparent 5px 8px, var(--ink) 8px 11px, transparent 11px 13px); }
 .hint { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); font: 500 11px var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; white-space: nowrap; }
 
 /* ABOUT */
@@ -388,8 +392,10 @@ details li { margin-bottom: 6px; }
   .bname { font-size: 20px; }
   .brole { font-size: 10px; }
   .bphoto { aspect-ratio: 1.15; }
-  .bfoot { font-size: 9.5px; }
-  .bar { width: 56px; }
+  .bfoot { font-size: 8.5px; gap: 6px; }
+  .bt { font-size: 8.5px; letter-spacing: 0.08em; }
+  .bseal img { width: 20px; height: 20px; }
+  .bar { width: 46px; }
   .hint { bottom: -22px; }
   .star { display: none; }
 }
@@ -466,7 +472,7 @@ details li { margin-bottom: 6px; }
   .xrow h4 { font-size: 21px; }
   .xrow .role { font-size: 13px; }
   .xrow p { font-size: 14.5px; }
-  .badge-zone { height: 440px; }
+  .badge-zone { height: 462px; }
   .ws { padding: 12px 12px 14px; }
   .ws-stats { grid-template-columns: repeat(2, 1fr); }
   .ws-cta { right: 20px; bottom: 20px; font-size: 12px; }

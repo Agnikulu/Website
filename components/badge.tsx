@@ -33,7 +33,8 @@ export function Badge() {
       const dy = Math.max(e.clientY - z.top, 40);
       return -Math.atan2(dx, dy);
     };
-    const clampAngle = (a: number) => Math.max(-MAX_ANGLE, Math.min(MAX_ANGLE, a));
+    const clampAngle = (a: number) =>
+      Math.max(-MAX_ANGLE, Math.min(MAX_ANGLE, a));
 
     const down = (e: PointerEvent) => {
       dragging = true;
@@ -97,21 +98,45 @@ export function Badge() {
   return (
     <div className="badge-zone" aria-label="ID badge, drag to swing">
       <div className="rig" ref={rig}>
-        <div className="strap" />
+        <div className="strap">
+          <span>{`${site.short} · `.repeat(4)}</span>
+        </div>
         <div className="clip" />
         <div className="badge">
           <div className="hole" />
+          <div className="bt">{site.short} · Portfolio</div>
           <div className="bphoto">
-            <Image src="/agnik-img.jpg" alt={site.name} fill sizes="250px" priority draggable={false} />
+            <Image
+              src="/agnik-img.jpg"
+              alt={site.name}
+              fill
+              sizes="250px"
+              priority
+              draggable={false}
+            />
           </div>
           <div className="bname">
             {site.first}
             <br />
             <em>{site.last}</em>
           </div>
-          <div className="brole">Software · AI · Systems</div>
+          <div className="brole">Software Engineer</div>
           <div className="bfoot">
-            <span>UMD · Comp Sci</span>
+            <span className="bseal">
+              <Image
+                src="/logos/umd-seal.svg"
+                alt="University of Maryland seal"
+                width={26}
+                height={26}
+                unoptimized
+                draggable={false}
+              />
+              <span>
+                University
+                <br />
+                of Maryland
+              </span>
+            </span>
             <span className="bar" />
           </div>
         </div>

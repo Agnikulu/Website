@@ -90,13 +90,13 @@ export default function Home() {
               </p>
               <div className="ctas">
                 <a className="btn fill" href="#work">
-                  view my work ↓
+                  View my work ↓
                 </a>
                 <a className="btn" href={site.linkedin} {...ext}>
-                  linkedin ↗
+                  LinkedIn ↗
                 </a>
                 <a className="btn" href={site.github} {...ext}>
-                  github ↗
+                  GitHub ↗
                 </a>
               </div>
             </div>
@@ -166,7 +166,7 @@ export default function Home() {
                 </div>
                 <h3>{s.title}</h3>
                 <p>{s.text}</p>
-                <span className="s3-go">view work →</span>
+                <span className="s3-go">View work →</span>
               </a>
             ))}
           </div>

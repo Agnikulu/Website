@@ -76,7 +76,7 @@ export function WikiSurgePreview() {
           })}
         </svg>
       </div>
-      <em className="ws-cta">visit the live site ↗</em>
+      <em className="ws-cta">Visit the live site ↗</em>
     </div>
   );
 }
