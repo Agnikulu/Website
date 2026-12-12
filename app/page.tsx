@@ -143,7 +143,7 @@ export default function Home() {
                   quality={90}
                 />
               </div>
-              <div className="cap">hi, i&apos;m agnik!</div>
+              <div className="cap">Hi, I&apos;m Agnik!</div>
             </div>
           </div>
         </div>
